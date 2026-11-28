@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "320635872002",
+    "firebase_url": "https://eproject-e14f4.firebaseio.com",
+    "project_id": "eproject-e14f4",
+    "storage_bucket": "eproject-e14f4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320635872002:android:e9e99d7c0a1ac3bba6581b",
+        "android_client_info": {
+          "package_name": "com.example.student_placement"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "320635872002-puml2qke1hm9cr2db89ouimv81c30538.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.student_placement",
+            "certificate_hash": "c37952d83a1240972d39529134143372ab15389a"
+          }
+        },
+        {
+          "client_id": "320635872002-4egs0anj6nbhffnn4m7uhksia7sbqf8l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACDkKEK4H3RSZt8E3LIKZWOLzXPzX1ZlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "320635872002-4egs0anj6nbhffnn4m7uhksia7sbqf8l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

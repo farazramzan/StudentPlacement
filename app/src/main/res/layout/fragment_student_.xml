@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#222121"
+
+    tools:context=".fragments.Student_Fragment">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+    <!-- TODO: Update blank fragment layout -->
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/lg"
+        android:background="@drawable/lg"
+        android:layout_gravity="center"
+
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Student"
+        android:textSize="40dp"
+        android:textColor="#ffff"
+
+        android:gravity="center"
+        />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@drawable/background"
+        />
+
+    <EditText
+        android:id="@+id/student_id"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+
+        android:layout_marginTop="10dp"
+        android:enabled="false"
+        android:gravity="center_horizontal"
+        android:hint="Student_Id"
+        android:textAlignment="center"
+        android:textColor="#ffff"
+        android:textSize="20dp" />
+    <EditText
+        android:id="@+id/student_name"
+        android:layout_marginTop="10dp"
+        android:layout_width="350dp"
+        android:layout_gravity="center"
+        android:layout_height="50dp"
+        android:hint="Student_Name"
+        android:textAlignment="center"
+        android:textColor="#ffff"
+        android:textSize="20dp"
+        android:gravity="center_horizontal" />
+
+    <EditText
+        android:id="@+id/student_password"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:hint="Student_Password"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:textColor="#ffff"
+        android:textSize="20dp" />
+
+    <Spinner
+        android:layout_marginTop="10dp"
+        android:id="@+id/Percantage"
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:entries="@array/Grades" />
+
+    <Spinner
+        android:layout_marginTop="10dp"
+        android:id="@+id/Branchs"
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:entries="@array/branch" />
+
+    <Button
+        android:id="@+id/Insert_Student"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="5dp"
+        android:text="Add"
+        android:background="@drawable/buttons"
+        android:textColor="#ffff"
+        android:textSize="20dp" />
+
+</LinearLayout>
+</FrameLayout>

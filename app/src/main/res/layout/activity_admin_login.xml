@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000"
+    tools:context=".Admin.Admin_login">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginTop="2dp"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/forback"
+
+            android:textSize="15dp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student "
+
+            android:textSize="37dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="20dp"
+
+            android:textColor="#439F47"
+            android:textFontWeight="2"
+            android:gravity="center"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Placement"
+            android:textSize="37dp"
+            android:layout_gravity="center"
+            android:textFontWeight="2"
+
+            android:layout_marginLeft="0dp"
+            android:textColor="#2196F3"
+            android:gravity="center"
+            />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="5dp"
+        android:background="#fff"
+        />
+    <ImageView
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="95dp"
+        android:layout_gravity="center"
+        android:background="@drawable/lg"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+android:text="Admin"
+        android:textSize="40dp"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        />
+    <EditText
+        android:id="@+id/admin_user"
+        android:layout_width="350dp"
+        android:layout_height="40dp"
+        android:background="#ffff"
+android:layout_gravity="center"
+        android:text="admin1711a@aptechgdn.net"
+        android:layout_marginTop="15dp"
+        android:hint="Username/Email"
+        android:textColor="#000"
+        android:textColorHint="#988E8E"
+        android:textAlignment="center"
+        />
+    <EditText
+        android:id="@+id/admin_pass"
+        android:layout_width="350dp"
+        android:layout_height="40dp"
+        android:background="#ffff"
+        android:layout_gravity="center"
+        android:layout_marginTop="15dp"
+        android:hint="Password"
+
+        android:inputType="textPassword"
+        android:textColor="#000"
+        android:textColorHint="#988E8E"
+        android:textAlignment="center"
+        />
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@+id/show_password"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginLeft="25dp"
+        android:text="Show Password"
+        android:textColor="#ffff"
+        />
+<Button
+    android:id="@+id/admin_Login_Button"
+    android:layout_width="250dp"
+    android:layout_height="50dp"
+    android:text="Login"
+    android:background="@drawable/background"
+android:layout_gravity="center"
+    android:layout_marginTop="10dp"
+    />
+</androidx.appcompat.widget.LinearLayoutCompat>

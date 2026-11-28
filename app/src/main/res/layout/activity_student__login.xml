@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000"
+    tools:context=".Student.Student_Login">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginTop="2dp"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/forback"
+
+            android:textSize="15dp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student "
+
+            android:textSize="37dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="20dp"
+
+            android:textColor="#439F47"
+            android:textFontWeight="2"
+            android:gravity="center"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Placement"
+            android:textSize="37dp"
+            android:layout_gravity="center"
+            android:textFontWeight="2"
+
+            android:layout_marginLeft="0dp"
+            android:textColor="#2196F3"
+            android:gravity="center"
+            />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="5dp"
+        android:background="#fff"
+        />
+    <ImageView
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="100dp"
+        android:layout_gravity="center"
+        android:background="@drawable/lg"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student"
+        android:textSize="40dp"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        />
+
+    <EditText
+        android:id="@+id/Student_Username_login"
+        android:layout_width="350dp"
+        android:layout_height="40dp"
+        android:background="#ffff"
+        android:layout_gravity="center"
+        android:text="Student364920"
+        android:layout_marginTop="15dp"
+        android:hint="Username"
+        android:textColor="#000"
+        android:textColorHint="#988E8E"
+        android:textAlignment="center"
+        />
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="50dp"
+        android:id="@+id/Student_Login_Button"
+        android:text="Login"
+        android:background="@drawable/round"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        />
+</androidx.appcompat.widget.LinearLayoutCompat>
